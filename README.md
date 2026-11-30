@@ -60,7 +60,7 @@ Estudiante de Ingeniería en Sistemas Computacionales y Desarrollador Full-Stack
 ## Acontecimiento histórico de hoy
 
 <!-- EVENTO_HISTORICO:START -->
-- 29/11/2026: **Año 2026** - en España, se celebran elecciones generales.
+- 30/11/2026: **Año 2024** - en el Estadio Monumental, Argentina, disputándose la final de la Copa Libertadores entre Mineiro y Botafogo, Gregore es expulsado a los 30 segundos de partido. Siendo la expulsión más rápida de la historia de la final continental y la tercera más rápida la historia de todo el torneo de CONMEBOL. Pese a esta incidencia, Botafogo se coronó campeón de América, ganando 3 a 1.
 <!-- EVENTO_HISTORICO:END -->
 
 ## Estadísticas de GitHub
@@ -78,6 +78,6 @@ Estudiante de Ingeniería en Sistemas Computacionales y Desarrollador Full-Stack
 
 📬 ¿Hablamos? Búscame en [LinkedIn](https://www.linkedin.com/in/luis-salazar-chz/)
 
-*Última actualización: 29 de noviembre de 2026*
+*Última actualización: 30 de noviembre de 2026*
 
 </div>
