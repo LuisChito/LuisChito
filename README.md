@@ -60,7 +60,7 @@ Estudiante de Ingeniería en Sistemas Computacionales y Desarrollador Full-Stack
 ## Acontecimiento histórico de hoy
 
 <!-- EVENTO_HISTORICO:START -->
-- 30/11/2026: **Año 2024** - en el Estadio Monumental, Argentina, disputándose la final de la Copa Libertadores entre Mineiro y Botafogo, Gregore es expulsado a los 30 segundos de partido. Siendo la expulsión más rápida de la historia de la final continental y la tercera más rápida la historia de todo el torneo de CONMEBOL. Pese a esta incidencia, Botafogo se coronó campeón de América, ganando 3 a 1.
+- 02/12/2026: **Año 2022** - en el parque Carlos Manuel de Céspedes de Manzanillo (provincia de Granma) reciben medalla conmemorativa Aniversario 50 del Movimiento de la Nueva Trova Pedro Enrique Vera Portales (periodista), Wilfredo Pachy Naranjo (Premio Nacional de la Música), Cándido Fabré, la emisora Radio Granma, el canal comunitario Golfovisión y el edificio sede del Gobierno local. También se declara a la Trova Cubana como patrimonio cultural inmaterial de la Nación.
 <!-- EVENTO_HISTORICO:END -->
 
 ## Estadísticas de GitHub
@@ -78,6 +78,6 @@ Estudiante de Ingeniería en Sistemas Computacionales y Desarrollador Full-Stack
 
 📬 ¿Hablamos? Búscame en [LinkedIn](https://www.linkedin.com/in/luis-salazar-chz/)
 
-*Última actualización: 30 de noviembre de 2026*
+*Última actualización: 02 de diciembre de 2026*
 
 </div>
