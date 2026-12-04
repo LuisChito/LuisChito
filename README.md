@@ -60,7 +60,7 @@ Estudiante de Ingeniería en Sistemas Computacionales y Desarrollador Full-Stack
 ## Acontecimiento histórico de hoy
 
 <!-- EVENTO_HISTORICO:START -->
-- 03/12/2026: **Año 2024** - El presidente de Corea del Sur, Yoon Suk-yeol, activa la Ley Marcial, ordena la suspensión de las actividades legislativas y abole la libertad de expresión. Sin embargo, es revocada horas después.
+- 04/12/2026: **Año 2023** - Debido a una filtración ocurrida a las 23H CET aproximadamente, Rockstar Games lanza oficialmente 15 horas antes el primer tráiler de su próxima entrega Grand Theft Auto, el cual estaba previsto lanzarse oficialmente el 5 de diciembre.
 <!-- EVENTO_HISTORICO:END -->
 
 ## Estadísticas de GitHub
@@ -78,6 +78,6 @@ Estudiante de Ingeniería en Sistemas Computacionales y Desarrollador Full-Stack
 
 📬 ¿Hablamos? Búscame en [LinkedIn](https://www.linkedin.com/in/luis-salazar-chz/)
 
-*Última actualización: 03 de diciembre de 2026*
+*Última actualización: 04 de diciembre de 2026*
 
 </div>
