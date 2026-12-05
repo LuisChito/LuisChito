@@ -60,7 +60,7 @@ Estudiante de Ingeniería en Sistemas Computacionales y Desarrollador Full-Stack
 ## Acontecimiento histórico de hoy
 
 <!-- EVENTO_HISTORICO:START -->
-- 04/12/2026: **Año 2023** - Debido a una filtración ocurrida a las 23H CET aproximadamente, Rockstar Games lanza oficialmente 15 horas antes el primer tráiler de su próxima entrega Grand Theft Auto, el cual estaba previsto lanzarse oficialmente el 5 de diciembre.
+- 05/12/2026: **Año 2023** - en Perú, el expresidente Alberto Fujimori recupera su libertad tras darse a conocer el fallo del Tribunal Constitucional en la que procedía su excarcelación.
 <!-- EVENTO_HISTORICO:END -->
 
 ## Estadísticas de GitHub
@@ -78,6 +78,6 @@ Estudiante de Ingeniería en Sistemas Computacionales y Desarrollador Full-Stack
 
 📬 ¿Hablamos? Búscame en [LinkedIn](https://www.linkedin.com/in/luis-salazar-chz/)
 
-*Última actualización: 04 de diciembre de 2026*
+*Última actualización: 05 de diciembre de 2026*
 
 </div>
