@@ -60,7 +60,7 @@ Estudiante de Ingeniería en Sistemas Computacionales y Desarrollador Full-Stack
 ## Acontecimiento histórico de hoy
 
 <!-- EVENTO_HISTORICO:START -->
-- 05/12/2026: **Año 2023** - en Perú, el expresidente Alberto Fujimori recupera su libertad tras darse a conocer el fallo del Tribunal Constitucional en la que procedía su excarcelación.
+- 06/12/2026: **Año 2022** - en Argentina, al emitirse la sentencia contra Cristina Fernández de Kirchner, se condenó penalmente por primera vez a un vicepresidente mientras ejercía su cargo por corrupción.
 <!-- EVENTO_HISTORICO:END -->
 
 ## Estadísticas de GitHub
@@ -78,6 +78,6 @@ Estudiante de Ingeniería en Sistemas Computacionales y Desarrollador Full-Stack
 
 📬 ¿Hablamos? Búscame en [LinkedIn](https://www.linkedin.com/in/luis-salazar-chz/)
 
-*Última actualización: 05 de diciembre de 2026*
+*Última actualización: 06 de diciembre de 2026*
 
 </div>
