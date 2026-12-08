@@ -60,7 +60,7 @@ Estudiante de Ingeniería en Sistemas Computacionales y Desarrollador Full-Stack
 ## Acontecimiento histórico de hoy
 
 <!-- EVENTO_HISTORICO:START -->
-- 07/12/2026: **Año 2025** - en Benín se produce un intento de golpe de Estado contra el presidente Patrice Talon (67), pero la situación se controla.
+- 08/12/2026: **Año 2024** - en Damasco (Siria), fuerzas opositoras al gobierno logran tomar el control de la ciudad tras la huida del presidente Bashar al-Ásad, marcando la caída de la dinastía Ásad tras 53 años en el poder.
 <!-- EVENTO_HISTORICO:END -->
 
 ## Estadísticas de GitHub
@@ -78,6 +78,6 @@ Estudiante de Ingeniería en Sistemas Computacionales y Desarrollador Full-Stack
 
 📬 ¿Hablamos? Búscame en [LinkedIn](https://www.linkedin.com/in/luis-salazar-chz/)
 
-*Última actualización: 07 de diciembre de 2026*
+*Última actualización: 08 de diciembre de 2026*
 
 </div>
