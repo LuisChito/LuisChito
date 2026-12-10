@@ -60,7 +60,7 @@ Estudiante de Ingeniería en Sistemas Computacionales y Desarrollador Full-Stack
 ## Acontecimiento histórico de hoy
 
 <!-- EVENTO_HISTORICO:START -->
-- 09/12/2026: **Año 2022** - en Perú se suscitan protestas en contra del gobierno de Dina Boluarte, por parte de un grupo de simpatizantes del destituido presidente Pedro Castillo.
+- 10/12/2026: **Año 2025** - la UNESCO declara a la Pasión de Cristo de Iztapalapa como Patrimonio cultural inmaterial de la Humanidad.
 <!-- EVENTO_HISTORICO:END -->
 
 ## Estadísticas de GitHub
@@ -78,6 +78,6 @@ Estudiante de Ingeniería en Sistemas Computacionales y Desarrollador Full-Stack
 
 📬 ¿Hablamos? Búscame en [LinkedIn](https://www.linkedin.com/in/luis-salazar-chz/)
 
-*Última actualización: 09 de diciembre de 2026*
+*Última actualización: 10 de diciembre de 2026*
 
 </div>
