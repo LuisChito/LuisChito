@@ -60,7 +60,7 @@ Estudiante de Ingeniería en Sistemas Computacionales y Desarrollador Full-Stack
 ## Acontecimiento histórico de hoy
 
 <!-- EVENTO_HISTORICO:START -->
-- 10/12/2026: **Año 2025** - la UNESCO declara a la Pasión de Cristo de Iztapalapa como Patrimonio cultural inmaterial de la Humanidad.
+- 11/12/2026: **Año 2022** - En México Se registra un sismo de 6.0 proviniendo de Tecpan Guerrero a las 8:31:30am.
 <!-- EVENTO_HISTORICO:END -->
 
 ## Estadísticas de GitHub
@@ -78,6 +78,6 @@ Estudiante de Ingeniería en Sistemas Computacionales y Desarrollador Full-Stack
 
 📬 ¿Hablamos? Búscame en [LinkedIn](https://www.linkedin.com/in/luis-salazar-chz/)
 
-*Última actualización: 10 de diciembre de 2026*
+*Última actualización: 11 de diciembre de 2026*
 
 </div>
