@@ -60,7 +60,7 @@ Estudiante de Ingeniería en Sistemas Computacionales y Desarrollador Full-Stack
 ## Acontecimiento histórico de hoy
 
 <!-- EVENTO_HISTORICO:START -->
-- 11/12/2026: **Año 2022** - En México Se registra un sismo de 6.0 proviniendo de Tecpan Guerrero a las 8:31:30am.
+- 12/12/2026: **Año 2022** - en Perú, la presidenta Dina Boluarte declara estado de emergencia a nivel nacional, debido a las protestas en su contra. Asimismo, propuso el adelanto de elecciones para el 2024.
 <!-- EVENTO_HISTORICO:END -->
 
 ## Estadísticas de GitHub
@@ -78,6 +78,6 @@ Estudiante de Ingeniería en Sistemas Computacionales y Desarrollador Full-Stack
 
 📬 ¿Hablamos? Búscame en [LinkedIn](https://www.linkedin.com/in/luis-salazar-chz/)
 
-*Última actualización: 11 de diciembre de 2026*
+*Última actualización: 12 de diciembre de 2026*
 
 </div>
