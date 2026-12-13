@@ -60,7 +60,7 @@ Estudiante de Ingeniería en Sistemas Computacionales y Desarrollador Full-Stack
 ## Acontecimiento histórico de hoy
 
 <!-- EVENTO_HISTORICO:START -->
-- 12/12/2026: **Año 2022** - en Perú, la presidenta Dina Boluarte declara estado de emergencia a nivel nacional, debido a las protestas en su contra. Asimismo, propuso el adelanto de elecciones para el 2024.
+- 13/12/2026: **Año 2023** - en Venezuela, aproximadamente a las 7:30 a. m. (UTC -4), al menos 20 fallecidos y una docena de heridos en un fatal accidente, producto de un choque de vehículos con un camión de combustible, en la Autopista Gran Mariscal de Ayacucho, sentido Caracas - Guarenas.
 <!-- EVENTO_HISTORICO:END -->
 
 ## Estadísticas de GitHub
@@ -78,6 +78,6 @@ Estudiante de Ingeniería en Sistemas Computacionales y Desarrollador Full-Stack
 
 📬 ¿Hablamos? Búscame en [LinkedIn](https://www.linkedin.com/in/luis-salazar-chz/)
 
-*Última actualización: 12 de diciembre de 2026*
+*Última actualización: 13 de diciembre de 2026*
 
 </div>
