@@ -60,7 +60,7 @@ Estudiante de Ingeniería en Sistemas Computacionales y Desarrollador Full-Stack
 ## Acontecimiento histórico de hoy
 
 <!-- EVENTO_HISTORICO:START -->
-- 13/12/2026: **Año 2023** - en Venezuela, aproximadamente a las 7:30 a. m. (UTC -4), al menos 20 fallecidos y una docena de heridos en un fatal accidente, producto de un choque de vehículos con un camión de combustible, en la Autopista Gran Mariscal de Ayacucho, sentido Caracas - Guarenas.
+- 15/12/2026: **Año 2024** - el Club América se corona campeón del Apertura 2024 del futbol mexicano, tras vencer 2-3 al Monterrey, significando su título 16 y el primer tricampeonato en la historia de los torneos cortos y el primero desde el torneo PRODE 1985 que se consigue dicha hazaña.
 <!-- EVENTO_HISTORICO:END -->
 
 ## Estadísticas de GitHub
@@ -78,6 +78,6 @@ Estudiante de Ingeniería en Sistemas Computacionales y Desarrollador Full-Stack
 
 📬 ¿Hablamos? Búscame en [LinkedIn](https://www.linkedin.com/in/luis-salazar-chz/)
 
-*Última actualización: 13 de diciembre de 2026*
+*Última actualización: 15 de diciembre de 2026*
 
 </div>
