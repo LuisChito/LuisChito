@@ -60,7 +60,7 @@ Estudiante de Ingeniería en Sistemas Computacionales y Desarrollador Full-Stack
 ## Acontecimiento histórico de hoy
 
 <!-- EVENTO_HISTORICO:START -->
-- 16/12/2026: **Año 2023** - En Argentina, una tormenta generalizada en casi todo el país genera destrozos sin precedentes. En Bahía Blanca fallecieron 13 personas y en el área metropolitana de Buenos Aires sucumbieron construcciones producto a fuertes ráfagas de viento y un conjunto de pequeños tornados. La tormenta también generó consecuencias en Uruguay, donde se registraron víctimas fatales.
+- 17/12/2026: **Año 2024** - En Vanuatu, tiene lugar un potente terremoto, de 7,3 grados en la escala de Richter, con cuantiosos daños materiales y hasta el momento, decenas de personas fallecidas.
 <!-- EVENTO_HISTORICO:END -->
 
 ## Estadísticas de GitHub
@@ -78,6 +78,6 @@ Estudiante de Ingeniería en Sistemas Computacionales y Desarrollador Full-Stack
 
 📬 ¿Hablamos? Búscame en [LinkedIn](https://www.linkedin.com/in/luis-salazar-chz/)
 
-*Última actualización: 16 de diciembre de 2026*
+*Última actualización: 17 de diciembre de 2026*
 
 </div>
