@@ -60,7 +60,7 @@ Estudiante de Ingeniería en Sistemas Computacionales y Desarrollador Full-Stack
 ## Acontecimiento histórico de hoy
 
 <!-- EVENTO_HISTORICO:START -->
-- 17/12/2026: **Año 2024** - En Vanuatu, tiene lugar un potente terremoto, de 7,3 grados en la escala de Richter, con cuantiosos daños materiales y hasta el momento, decenas de personas fallecidas.
+- 18/12/2026: **Año 2022** - la Selección de Argentina se consagra campeón del mundo después de 36 años al derrotar en tanda de penaltis a la selección francesa por 4 a 2, en la final de Catar 2022.
 <!-- EVENTO_HISTORICO:END -->
 
 ## Estadísticas de GitHub
@@ -78,6 +78,6 @@ Estudiante de Ingeniería en Sistemas Computacionales y Desarrollador Full-Stack
 
 📬 ¿Hablamos? Búscame en [LinkedIn](https://www.linkedin.com/in/luis-salazar-chz/)
 
-*Última actualización: 17 de diciembre de 2026*
+*Última actualización: 18 de diciembre de 2026*
 
 </div>
