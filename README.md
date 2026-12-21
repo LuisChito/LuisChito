@@ -60,7 +60,7 @@ Estudiante de Ingeniería en Sistemas Computacionales y Desarrollador Full-Stack
 ## Acontecimiento histórico de hoy
 
 <!-- EVENTO_HISTORICO:START -->
-- 20/12/2026: **Año 2019** - la Fuerza Espacial de los Estados Unidos se convierte en la primera nueva rama de las Fuerzas Armadas de los Estados Unidos desde 1947.
+- 21/12/2026: **Año 2020** - Conjunción de Júpiter y Saturno.
 <!-- EVENTO_HISTORICO:END -->
 
 ## Estadísticas de GitHub
@@ -78,6 +78,6 @@ Estudiante de Ingeniería en Sistemas Computacionales y Desarrollador Full-Stack
 
 📬 ¿Hablamos? Búscame en [LinkedIn](https://www.linkedin.com/in/luis-salazar-chz/)
 
-*Última actualización: 20 de diciembre de 2026*
+*Última actualización: 21 de diciembre de 2026*
 
 </div>
