@@ -60,7 +60,7 @@ Estudiante de Ingeniería en Sistemas Computacionales y Desarrollador Full-Stack
 ## Acontecimiento histórico de hoy
 
 <!-- EVENTO_HISTORICO:START -->
-- 21/12/2026: **Año 2020** - Conjunción de Júpiter y Saturno.
+- 22/12/2026: **Año 2022** - en Viña del Mar (Chile) ocurre un incendio que deja 2 fallecidos, 67 heridos y alrededor de 371 viviendas fueron afectadas.
 <!-- EVENTO_HISTORICO:END -->
 
 ## Estadísticas de GitHub
@@ -78,6 +78,6 @@ Estudiante de Ingeniería en Sistemas Computacionales y Desarrollador Full-Stack
 
 📬 ¿Hablamos? Búscame en [LinkedIn](https://www.linkedin.com/in/luis-salazar-chz/)
 
-*Última actualización: 21 de diciembre de 2026*
+*Última actualización: 22 de diciembre de 2026*
 
 </div>
