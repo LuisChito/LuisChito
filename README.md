@@ -60,7 +60,7 @@ Estudiante de Ingeniería en Sistemas Computacionales y Desarrollador Full-Stack
 ## Acontecimiento histórico de hoy
 
 <!-- EVENTO_HISTORICO:START -->
-- 22/12/2026: **Año 2022** - en Viña del Mar (Chile) ocurre un incendio que deja 2 fallecidos, 67 heridos y alrededor de 371 viviendas fueron afectadas.
+- 23/12/2026: **Año 2019** - el presidente chileno Sebastián Piñera promulga la reforma constitucional que da inicio al Proceso constituyente en Chile.
 <!-- EVENTO_HISTORICO:END -->
 
 ## Estadísticas de GitHub
@@ -78,6 +78,6 @@ Estudiante de Ingeniería en Sistemas Computacionales y Desarrollador Full-Stack
 
 📬 ¿Hablamos? Búscame en [LinkedIn](https://www.linkedin.com/in/luis-salazar-chz/)
 
-*Última actualización: 22 de diciembre de 2026*
+*Última actualización: 23 de diciembre de 2026*
 
 </div>
