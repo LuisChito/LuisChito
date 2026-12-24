@@ -60,7 +60,7 @@ Estudiante de Ingeniería en Sistemas Computacionales y Desarrollador Full-Stack
 ## Acontecimiento histórico de hoy
 
 <!-- EVENTO_HISTORICO:START -->
-- 23/12/2026: **Año 2019** - el presidente chileno Sebastián Piñera promulga la reforma constitucional que da inicio al Proceso constituyente en Chile.
+- 24/12/2026: **Año 2023** - en Inglaterra, por primera vez en el siglo y desde 1995, se jugó un partido de la Premier League en Nochebuena. El resultado fue victoria del Wolverhampton sobre el Chelsea.
 <!-- EVENTO_HISTORICO:END -->
 
 ## Estadísticas de GitHub
@@ -78,6 +78,6 @@ Estudiante de Ingeniería en Sistemas Computacionales y Desarrollador Full-Stack
 
 📬 ¿Hablamos? Búscame en [LinkedIn](https://www.linkedin.com/in/luis-salazar-chz/)
 
-*Última actualización: 23 de diciembre de 2026*
+*Última actualización: 24 de diciembre de 2026*
 
 </div>
