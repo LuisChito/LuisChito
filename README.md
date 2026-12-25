@@ -60,7 +60,7 @@ Estudiante de Ingeniería en Sistemas Computacionales y Desarrollador Full-Stack
 ## Acontecimiento histórico de hoy
 
 <!-- EVENTO_HISTORICO:START -->
-- 24/12/2026: **Año 2023** - en Inglaterra, por primera vez en el siglo y desde 1995, se jugó un partido de la Premier League en Nochebuena. El resultado fue victoria del Wolverhampton sobre el Chelsea.
+- 25/12/2026: **Año 2023** - Ucrania celebra por primera vez en esta fecha (en el Calendario Gregoriano) la Navidad Ortodoxa, esto como respuesta a Rusia, por los crímenes que ha cometido en contra de ese país en el contexto de la Invasión rusa de Ucrania, iniciada en 2022 y con el fin de apartarse de las celebraciones rusas por dicho motivo.
 <!-- EVENTO_HISTORICO:END -->
 
 ## Estadísticas de GitHub
@@ -78,6 +78,6 @@ Estudiante de Ingeniería en Sistemas Computacionales y Desarrollador Full-Stack
 
 📬 ¿Hablamos? Búscame en [LinkedIn](https://www.linkedin.com/in/luis-salazar-chz/)
 
-*Última actualización: 24 de diciembre de 2026*
+*Última actualización: 25 de diciembre de 2026*
 
 </div>
