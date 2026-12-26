@@ -60,7 +60,7 @@ Estudiante de Ingeniería en Sistemas Computacionales y Desarrollador Full-Stack
 ## Acontecimiento histórico de hoy
 
 <!-- EVENTO_HISTORICO:START -->
-- 25/12/2026: **Año 2023** - Ucrania celebra por primera vez en esta fecha (en el Calendario Gregoriano) la Navidad Ortodoxa, esto como respuesta a Rusia, por los crímenes que ha cometido en contra de ese país en el contexto de la Invasión rusa de Ucrania, iniciada en 2022 y con el fin de apartarse de las celebraciones rusas por dicho motivo.
+- 26/12/2026: **Año 2025** - Israel reconoce a Somalilandia como un estado independiente y soberano, siendo el primer país en reconocer a dicha nación en sus más de 30 años de existencia.
 <!-- EVENTO_HISTORICO:END -->
 
 ## Estadísticas de GitHub
@@ -78,6 +78,6 @@ Estudiante de Ingeniería en Sistemas Computacionales y Desarrollador Full-Stack
 
 📬 ¿Hablamos? Búscame en [LinkedIn](https://www.linkedin.com/in/luis-salazar-chz/)
 
-*Última actualización: 25 de diciembre de 2026*
+*Última actualización: 26 de diciembre de 2026*
 
 </div>
