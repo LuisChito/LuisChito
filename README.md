@@ -60,7 +60,7 @@ Estudiante de Ingeniería en Sistemas Computacionales y Desarrollador Full-Stack
 ## Acontecimiento histórico de hoy
 
 <!-- EVENTO_HISTORICO:START -->
-- 26/12/2026: **Año 2025** - Israel reconoce a Somalilandia como un estado independiente y soberano, siendo el primer país en reconocer a dicha nación en sus más de 30 años de existencia.
+- 27/12/2026: **Año 2019** - en el Aeropuerto Internacional de Almatý (Kazajistán), el vuelo 2100 de Bek Air se estrella poco después de despegar. Fallecen 12 personas y 65 quedan heridas.
 <!-- EVENTO_HISTORICO:END -->
 
 ## Estadísticas de GitHub
@@ -78,6 +78,6 @@ Estudiante de Ingeniería en Sistemas Computacionales y Desarrollador Full-Stack
 
 📬 ¿Hablamos? Búscame en [LinkedIn](https://www.linkedin.com/in/luis-salazar-chz/)
 
-*Última actualización: 26 de diciembre de 2026*
+*Última actualización: 27 de diciembre de 2026*
 
 </div>
