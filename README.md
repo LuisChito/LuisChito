@@ -60,7 +60,7 @@ Estudiante de Ingeniería en Sistemas Computacionales y Desarrollador Full-Stack
 ## Acontecimiento histórico de hoy
 
 <!-- EVENTO_HISTORICO:START -->
-- 28/12/2026: **Año 2014** - El Vuelo 8501 de Indonesia AirAsia cae al Mar de Java, en la ruta de Indonesia a Singapur, con 162 personas a bordo.
+- 29/12/2026: **Año 2024** - el Sol produce varias erupciones. Dos años más tarde (2 de febrero de 2026) sucederán 17 erupciones solares en un solo día, lo que se considera el récord en la historia humana.
 <!-- EVENTO_HISTORICO:END -->
 
 ## Estadísticas de GitHub
@@ -78,6 +78,6 @@ Estudiante de Ingeniería en Sistemas Computacionales y Desarrollador Full-Stack
 
 📬 ¿Hablamos? Búscame en [LinkedIn](https://www.linkedin.com/in/luis-salazar-chz/)
 
-*Última actualización: 28 de diciembre de 2026*
+*Última actualización: 29 de diciembre de 2026*
 
 </div>
