@@ -60,7 +60,7 @@ Estudiante de Ingeniería en Sistemas Computacionales y Desarrollador Full-Stack
 ## Acontecimiento histórico de hoy
 
 <!-- EVENTO_HISTORICO:START -->
-- 29/12/2026: **Año 2024** - el Sol produce varias erupciones. Dos años más tarde (2 de febrero de 2026) sucederán 17 erupciones solares en un solo día, lo que se considera el récord en la historia humana.
+- 30/12/2026: **Año 2021** - en Argentina, se supera por primera vez los 50 000 casos de COVID-19.
 <!-- EVENTO_HISTORICO:END -->
 
 ## Estadísticas de GitHub
@@ -78,6 +78,6 @@ Estudiante de Ingeniería en Sistemas Computacionales y Desarrollador Full-Stack
 
 📬 ¿Hablamos? Búscame en [LinkedIn](https://www.linkedin.com/in/luis-salazar-chz/)
 
-*Última actualización: 29 de diciembre de 2026*
+*Última actualización: 30 de diciembre de 2026*
 
 </div>
