@@ -60,7 +60,7 @@ Estudiante de Ingeniería en Sistemas Computacionales y Desarrollador Full-Stack
 ## Acontecimiento histórico de hoy
 
 <!-- EVENTO_HISTORICO:START -->
-- 30/12/2026: **Año 2021** - en Argentina, se supera por primera vez los 50 000 casos de COVID-19.
+- 31/12/2026: **Año 2024** - en África, Zimbabue abole la pena de muerte.
 <!-- EVENTO_HISTORICO:END -->
 
 ## Estadísticas de GitHub
@@ -78,6 +78,6 @@ Estudiante de Ingeniería en Sistemas Computacionales y Desarrollador Full-Stack
 
 📬 ¿Hablamos? Búscame en [LinkedIn](https://www.linkedin.com/in/luis-salazar-chz/)
 
-*Última actualización: 30 de diciembre de 2026*
+*Última actualización: 31 de diciembre de 2026*
 
 </div>
