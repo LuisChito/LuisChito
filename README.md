@@ -60,7 +60,7 @@ Estudiante de Ingeniería en Sistemas Computacionales y Desarrollador Full-Stack
 ## Acontecimiento histórico de hoy
 
 <!-- EVENTO_HISTORICO:START -->
-- 31/12/2026: **Año 2024** - en África, Zimbabue abole la pena de muerte.
+- 01/01/2027: **Año 2026** - Bulgaria adopta oficialmente el euro, convirtiéndose en el 21.er país de la eurozona.
 <!-- EVENTO_HISTORICO:END -->
 
 ## Estadísticas de GitHub
@@ -78,6 +78,6 @@ Estudiante de Ingeniería en Sistemas Computacionales y Desarrollador Full-Stack
 
 📬 ¿Hablamos? Búscame en [LinkedIn](https://www.linkedin.com/in/luis-salazar-chz/)
 
-*Última actualización: 31 de diciembre de 2026*
+*Última actualización: 01 de enero de 2027*
 
 </div>
