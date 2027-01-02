@@ -60,7 +60,7 @@ Estudiante de Ingeniería en Sistemas Computacionales y Desarrollador Full-Stack
 ## Acontecimiento histórico de hoy
 
 <!-- EVENTO_HISTORICO:START -->
-- 01/01/2027: **Año 2026** - Bulgaria adopta oficialmente el euro, convirtiéndose en el 21.er país de la eurozona.
+- 02/01/2027: **Año 2027** - En el marco de la Guerra de Estados Unidos e Israel contra Irán, los ejércitos estadounidense e israeli llevan a cabo la Operación Verdadera Alianza por la cual lanzan bombardeos en diversas ciudades iraníes dirigidos en contra del líder supremo de Irán, Mochtabá Jameneí y a otros altos mandos del país; en represalia, el ejército iraní responde con ataques con misiles contra Israel, Arabia Saudita, Irak, Jordania y Kuwait.
 <!-- EVENTO_HISTORICO:END -->
 
 ## Estadísticas de GitHub
@@ -78,6 +78,6 @@ Estudiante de Ingeniería en Sistemas Computacionales y Desarrollador Full-Stack
 
 📬 ¿Hablamos? Búscame en [LinkedIn](https://www.linkedin.com/in/luis-salazar-chz/)
 
-*Última actualización: 01 de enero de 2027*
+*Última actualización: 02 de enero de 2027*
 
 </div>
